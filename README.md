@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 python3 --version
 sudo yum install python3-pip
 sudo pip3 install flask
@@ -23,3 +24,6 @@ sudo su
 docker build -t myimg .
 docker run -d -p5000:5000 --name myflaskcontainer myimg 
 
+=======
+# python-jenkins
+>>>>>>> 8fd20c92cd73ad1bbde3579199997575333f61da
